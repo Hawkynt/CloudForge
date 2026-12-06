@@ -19,6 +19,8 @@
 
 > An autonomous innovation-driven development orchestrator that drives an AI coding agent through 18 structured engineering phases (IREB, DDD, BDD, TDD, ISTQB, MoSCoW, innovation gates with KPIs) to complete software tasks with zero user intervention.
 
+![CloudForge](docs/hero.svg)
+
 ## 🧭 Vision
 
 Most attempts to get useful work out of a coding agent fail in the same place: the agent is given a
